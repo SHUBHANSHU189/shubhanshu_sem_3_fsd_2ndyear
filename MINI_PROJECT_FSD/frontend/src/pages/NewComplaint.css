@@ -1,0 +1,134 @@
+
+.complaint-page {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 15% 20%, rgba(99, 102, 241, 0.18), transparent 32%),
+    radial-gradient(circle at 85% 80%, rgba(6, 182, 212, 0.14), transparent 30%),
+    linear-gradient(135deg, #080d20, #111936, #17143b);
+  color: #ffffff;
+}
+
+.complaint-nav {
+  min-height: 82px;
+  background: rgba(8, 11, 42, 0.94);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  color: #ffffff;
+  padding: 18px clamp(20px, 6vw, 90px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.complaint-nav a {
+  color: #67e8f9;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.complaint-container {
+  width: calc(100% - 40px);
+  max-width: 650px;
+  margin: 40px auto;
+  background: rgba(19, 29, 59, 0.82);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  padding: 42px;
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  border-radius: 24px;
+  box-shadow: 0 25px 70px rgba(0, 0, 0, 0.35);
+}
+
+.complaint-container h1 {
+  color: #ffffff;
+}
+
+.complaint-container p {
+  color: #aab6d1;
+  margin-bottom: 25px;
+}
+
+.complaint-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.complaint-container label {
+  font-weight: 600;
+  color: #dbeafe;
+}
+
+.complaint-container input,
+.complaint-container select,
+.complaint-container textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 15px 16px;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  border-radius: 11px;
+  font-size: 14px;
+  margin-bottom: 12px;
+  color: #ffffff;
+  background: rgba(8, 15, 35, 0.65);
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.complaint-container select {
+  color-scheme: dark;
+}
+
+.complaint-container input::placeholder,
+.complaint-container textarea::placeholder {
+  color: #7786a5;
+}
+
+.complaint-container input:focus,
+.complaint-container select:focus,
+.complaint-container textarea:focus {
+  border-color: #22d3ee;
+  box-shadow: 0 0 0 3px rgba(34, 211, 238, 0.12);
+  background: rgba(8, 15, 35, 0.9);
+}
+
+.complaint-container textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.complaint-container button {
+  background: linear-gradient(110deg, #6366f1, #3b82f6, #06b6d4);
+  color: #ffffff;
+  padding: 15px;
+  border: none;
+  border-radius: 11px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+
+.complaint-container button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(6, 182, 212, 0.25);
+}
+
+@media (max-width: 480px) {
+  .complaint-nav {
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .complaint-nav h2 {
+    font-size: 20px;
+  }
+
+  .complaint-container {
+    width: calc(100% - 24px);
+    padding: 32px 23px;
+    margin: 24px auto;
+  }
+}
